@@ -1,7 +1,7 @@
 // Wait for DOM to be fully loaded
 document.addEventListener("DOMContentLoaded", function () {
   // Get DOM elements
-  const greetBtn = document.getElementById("greet-btn");
+  const greetBtn = document.getElementById("greet-btn123");
   const colorBtn = document.getElementById("color-btn");
   const greeting = document.getElementById("greeting");
   const mainTitle = document.getElementById("main-title");
